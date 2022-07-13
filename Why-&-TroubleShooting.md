@@ -1,4 +1,4 @@
-## 1. MYSQL vs PostgreSQL
+## 1. (WHY?) MYSQL vs PostgreSQL
 - MVCC (Multi-Version-Concurrency-Control) 패턴인 PostgreSQL을 선택
 - SidePro에는 조회 수를 체크하는 부분과 많은 인원을 목표로 하기 때문에 MVCC 패턴을 가진 PostgreSQL을 선택
 
