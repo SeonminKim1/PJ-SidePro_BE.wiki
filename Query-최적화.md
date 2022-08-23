@@ -2,6 +2,7 @@
 ⚔ DRF ORM select_related(), prefetch_related()를 이용하여 쿼리 최적화 진행
  - 지연로딩을 사용할 경우 연관관계가 있는 엔티티가 필요한 경우라면, Select 쿼리를 여러번 수행해서 엔티티를 조회하게 되므로
 따라서 성능에 문제가 생길 수 있다. select_related, prefetch_related를 사용하여 즉시로딩 (Eager Loading)하여 쿼리를 최적화하였습니다.
+
 ![image](https://user-images.githubusercontent.com/87006912/186122633-6559c12d-e530-4f30-9ffe-ad3a807738ae.png)
 
 
