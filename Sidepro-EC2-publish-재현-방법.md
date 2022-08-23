@@ -39,6 +39,16 @@
 ```
 scp -i /c/aws_keys/sidepro_ec2.pem -r C:/Users/urse/Desktop/vscode/_sidepro_BE/.env ubuntu@ec2-3-37-194-222.ap-northeast-2.compute.amazonaws.com:~/
 ```
+- 혹시 daphne 이 정상적으로 실행되지 않을 경우
+```
+# case 1. 최초 서버 run시 안되는 경우
+mkdir /run/daphne # 생성
+cd /run/daphne # 서버 돌린후 해당파일안에 .sock이 정상적으로 생성되는지 확인
+
+# case 2. docker-compose down 후 재 up 시 sock이 사용 중이라고 뜨는 경우
+ps -ef | grep daphne # daphne pid 찾아서 kill 필요
+kill -9 <pid> 
+```
 
 #### 3-2. FE 체크사항
 - _base.js에서 IP 맞춰주기
