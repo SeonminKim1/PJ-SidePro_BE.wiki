@@ -4,6 +4,9 @@
 - ec2 내부에서 sidepro_be/ 폴더 생성
 - 프로젝트 git pull, clone 후 checkout publish
 - 하단 3. 까지 수행 후 sudo docker-compose up (nginx, redis, gunicorn, daphne / 4개 뜨면 성공)
+- EC2 인바운드 규칙
+
+![image](https://user-images.githubusercontent.com/33525798/186121053-0dcc59f4-9777-4cfe-afa9-e107140cce29.png)
 
 
 ### 2. FE 셋팅
