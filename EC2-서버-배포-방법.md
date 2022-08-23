@@ -1,4 +1,4 @@
-### BE 셋팅
+### 1. BE 셋팅
 - ec2 생성, ec2 rdb 생성
 - docker, docker-compose 설치 (config/deploy.sh or [AWS 20.04 Docker, Docker-compose 설치하기](https://yubi5050.tistory.com/127) 참고 
 - ec2 내부에서 sidepro_be/ 폴더 생성
@@ -25,14 +25,15 @@
 }
 ```
 - 버킷 (속성 탭) 정적 웹 사이트 호스팅 활성화 => 인덱스 문서 : home.html
+- aws 정적 호스팅 링크 (ex. http://sidepro.shop.s3-website.ap-northeast-2.amazonaws.com 로 접속)
 
 ### 3. BE, FE
-#### BE 체크사항
+#### 3-1. BE 체크사항
 - settings.py ALLOWED_HOSTS, redis_ip, CORS 설정 여부
 - .env ec2 sidepro로 전달 (scp 명령어 권장)
 ```
 scp -i /c/aws_keys/sidepro_ec2.pem -r C:/Users/urse/Desktop/vscode/_sidepro_BE/.env ubuntu@ec2-3-37-194-222.ap-northeast-2.compute.amazonaws.com:~/
 ```
 
-#### FE 체크사항
+#### 3-2. FE 체크사항
 - _base.js에서 IP 맞춰주기
