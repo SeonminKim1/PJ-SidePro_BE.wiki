@@ -5,6 +5,7 @@
 - 프로젝트 git pull, clone 후 checkout publish
 - 하단 3. 까지 수행 후 sudo docker-compose up (nginx, redis, gunicorn, daphne / 4개 뜨면 성공)
 
+
 ### 2. FE 셋팅
 - S3에 FE 프로젝트 코드 sidepro.shop 이란 Bucket 이름으로 올리기
 - 버킷 (권한 탭) 퍼블릭 엑세스 차단 비활성화
@@ -26,6 +27,7 @@
 ```
 - 버킷 (속성 탭) 정적 웹 사이트 호스팅 활성화 => 인덱스 문서 : home.html
 - aws 정적 호스팅 링크 (ex. http://sidepro.shop.s3-website.ap-northeast-2.amazonaws.com 로 접속)
+
 
 ### 3. BE, FE
 #### 3-1. BE 체크사항
