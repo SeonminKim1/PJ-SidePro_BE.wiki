@@ -1,4 +1,4 @@
-## 🛠 AI 추천 서비스 CronTab으로 Response Time 단축 하기
+## 🛠 AI 추천 서비스 CronTab으로 Response Time 개선하기
 
 
 ### 🎈 사용 배경
